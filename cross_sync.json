@@ -1,14 +1,10 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 42,
+  "repaired": 40,
   "channels": [
     {
       "channel": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
-    },
-    {
-      "channel": "Aastha Prime 1",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
     },
     {
       "channel": "T Sports",
@@ -27,20 +23,20 @@
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
-      "channel": "Aradana TV",
-      "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8"
-    },
-    {
       "channel": "Bharat Samachar",
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
     },
     {
-      "channel": "DD Manipur",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8"
+      "channel": "Aradana TV",
+      "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8"
     },
     {
       "channel": "Fox Sports 2",
       "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
+    },
+    {
+      "channel": "DD Manipur",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8"
     },
     {
       "channel": "Goldmines 2",
@@ -51,8 +47,12 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
-      "channel": "Goldmines",
-      "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
+      "channel": "Gangaur TV",
+      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
+    },
+    {
+      "channel": "Ishwar Bhakti TV",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8"
     },
     {
       "channel": "Goldmines Movies",
@@ -61,6 +61,10 @@
     {
       "channel": "Goldmines Bollywood",
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "Goldmines",
+      "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
     },
     {
       "channel": "Pratham News",
@@ -75,10 +79,6 @@
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "Sadhna",
-      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8"
-    },
-    {
       "channel": "Republic Bharat",
       "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8"
     },
@@ -91,6 +91,10 @@
       "url": "http://stream.mcquack.net/114/index.m3u8"
     },
     {
+      "channel": "Animal Planet Latin America",
+      "url": "http://190.128.214.97:64333/play/a01n/index.m3u8"
+    },
+    {
       "channel": "Cartoon Network (Italy)",
       "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
@@ -99,28 +103,28 @@
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
-    },
-    {
       "channel": "Discovery History",
       "url": "http://37.49.224.5/stream/12/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Western Europe Portugal",
-      "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec"
+      "channel": "Cartoon Network Asia Thailand",
+      "url": "http://103.148.210.190:8000/play/a14r"
+    },
+    {
+      "channel": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
     },
     {
-      "channel": "Disney Channel Latin America South",
-      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
-    },
-    {
       "channel": "Investigation Discovery (Russia)",
       "url": "http://stream.mcquack.net/205/index.m3u8"
+    },
+    {
+      "channel": "Disney Channel Latin America South",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
       "channel": "National Geographic (Netherlands)",
@@ -131,20 +135,8 @@
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Asia Thailand",
-      "url": "http://103.148.210.190:8000/play/a14r"
-    },
-    {
-      "channel": "National Geographic Wild (Poland) (576i)",
-      "url": "http://92.114.85.87:8010/play/a005/index.m3u8"
-    },
-    {
       "channel": "National Geographic Wild (Russia) HD",
       "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
-    },
-    {
-      "channel": "Animal Planet Latin America",
-      "url": "http://190.128.214.97:64333/play/a01n/index.m3u8"
     },
     {
       "channel": "Cartoon Network CEE",
