@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 52,
+  "repaired": 36,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
@@ -11,24 +11,12 @@
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
     },
     {
-      "channel": "Aastha International",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
-    },
-    {
-      "channel": "T Sports",
-      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
-    },
-    {
       "channel": "Aastha UK",
       "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
     },
     {
-      "channel": "Aastha Prime 1",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
-    },
-    {
-      "channel": "Apna Punjab TV (Canada)",
-      "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8"
+      "channel": "T Sports",
+      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
       "channel": "Anand Wari TV",
@@ -39,88 +27,44 @@
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
-      "channel": "Aradana TV",
-      "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8"
-    },
-    {
-      "channel": "Colors Rishtey Americas",
-      "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
-    },
-    {
       "channel": "Bharat Samachar",
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
+    },
+    {
+      "channel": "Fast Sports 1",
+      "url": "http://s7.merlive.am/Fastsports/index.m3u8"
     },
     {
       "channel": "Fox Sports 2",
       "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
     },
     {
-      "channel": "DD Manipur",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8"
-    },
-    {
       "channel": "Goldmines 2",
       "url": "https://fta.ektv.in/live/46/46_0.m3u8"
-    },
-    {
-      "channel": "God Stands TV Hindi",
-      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
-    },
-    {
-      "channel": "Kalika TV",
-      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
-    },
-    {
-      "channel": "Anand TV (India)",
-      "url": "https://live.legitpro.co.in/anandtv/index.m3u8"
-    },
-    {
-      "channel": "Ishwar Bhakti TV",
-      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8"
-    },
-    {
-      "channel": "Goldmines Movies",
-      "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8"
-    },
-    {
-      "channel": "Goldmines",
-      "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
     },
     {
       "channel": "Goldmines Bollywood",
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Pocket Films",
-      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"
+      "channel": "God Stands TV Hindi",
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
       "channel": "Pratham News",
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Sony Yay!",
-      "url": "https://r2.amml.in/sony-yay/live.m3u8"
+      "channel": "Pocket Films",
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"
     },
     {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "Republic Bharat",
-      "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8"
-    },
-    {
-      "channel": "Vision Beats",
-      "url": "http://a-edge.bliscdn.com/Visionbeats/index.m3u8"
-    },
-    {
       "channel": "Animal Planet (United Kingdom)",
       "url": "http://37.49.224.5/stream/10/index.m3u8"
-    },
-    {
-      "channel": "Cartoon Network (United States)",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
     },
     {
       "channel": "Animal Planet (Russia)",
@@ -133,10 +77,6 @@
     {
       "channel": "Animal Planet Latin America",
       "url": "http://190.128.214.97:64333/play/a01n/index.m3u8"
-    },
-    {
-      "channel": "Cartoon Network (United States) West (1080p)",
-      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
     },
     {
       "channel": "Cartoon Network CEE Germany",
@@ -155,24 +95,20 @@
       "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
     },
     {
+      "channel": "Disney Channel Latin America Panregional HD",
+      "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+    },
+    {
       "channel": "Cartoon Network Latin America",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
-    },
-    {
-      "channel": "Investigation Discovery (Russia)",
-      "url": "http://stream.mcquack.net/205/index.m3u8"
-    },
-    {
-      "channel": "Investigation Discovery (United States) (1080p)",
-      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel": "Disney Channel Latin America South",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
-      "channel": "Zee Bharat",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8"
+      "channel": "Investigation Discovery (Russia)",
+      "url": "http://stream.mcquack.net/205/index.m3u8"
     },
     {
       "channel": "National Geographic (Netherlands)",
@@ -183,16 +119,20 @@
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
     {
-      "channel": "National Geographic (United States)",
-      "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
-    },
-    {
       "channel": "National Geographic Wild (Russia) HD",
       "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
     },
     {
+      "channel": "Nickelodeon (India)",
+      "url": "http://103.148.210.190:8000/play/a0zu"
+    },
+    {
       "channel": "Cartoon Network CEE",
       "url": "http://193.33.39.108:9007/play/a00l"
+    },
+    {
+      "channel": "Cartoon Network CEE Russia",
+      "url": "http://s7.merlive.am/CartoonNetwork/index.m3u8"
     },
     {
       "channel": "FashionTV (India)",
@@ -205,10 +145,6 @@
     {
       "channel": "Cartoon Network CEE Romania (576i)",
       "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
-    },
-    {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
     }
   ]
 }
