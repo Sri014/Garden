@@ -1,18 +1,30 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 37,
+  "repaired": 45,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
       "url": "http://205.235.6.29:8000/play/a0xa/index.m3u8"
     },
     {
+      "channel": "TNT Sports Premium HD",
+      "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
+    },
+    {
       "channel": "Fast Sports 1",
       "url": "http://s7.merlive.am/Fastsports/index.m3u8"
     },
     {
-      "channel": "TNT Sports Premium HD",
-      "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
+      "channel": "Aastha International",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
+    },
+    {
+      "channel": "Aastha Prime 1",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
+    },
+    {
+      "channel": "Aastha UK",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
     },
     {
       "channel": "T Sports",
@@ -27,16 +39,16 @@
       "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
     },
     {
-      "channel": "B4U Music",
-      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
-    },
-    {
       "channel": "Anand Wari TV",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
+    },
+    {
+      "channel": "Colors Rishtey Americas",
+      "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -59,32 +71,52 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
+      "channel": "B4U Music",
+      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
+    },
+    {
       "channel": "Kalika TV",
       "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
+    },
+    {
+      "channel": "Network 10",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/network10/playlist.m3u8"
     },
     {
       "channel": "Nickelodeon (India)",
       "url": "http://103.148.210.190:8000/play/a0zu"
     },
     {
-      "channel": "Pratham News",
-      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "Pocket Films",
       "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"
+    },
+    {
+      "channel": "Pratham News",
+      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "Animal Planet (Russia)",
-      "url": "http://stream.mcquack.net/114/index.m3u8"
+      "channel": "Vision Beats",
+      "url": "http://a-edge.bliscdn.com/Visionbeats/index.m3u8"
     },
     {
       "channel": "Cartoon Network (Italy)",
       "url": "http://185.227.34.104/stream/122/index.m3u8"
+    },
+    {
+      "channel": "ZB Cartoon",
+      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+    },
+    {
+      "channel": "Animal Planet (Russia)",
+      "url": "http://stream.mcquack.net/114/index.m3u8"
+    },
+    {
+      "channel": "Cartoon Network (United States)",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -97,6 +129,10 @@
     {
       "channel": "Disney Channel Latin America Panregional HD",
       "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+    },
+    {
+      "channel": "Disney Jr. Latin America North HD",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
     },
     {
       "channel": "Investigation Discovery (France)",
@@ -115,10 +151,6 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
-      "channel": "Cartoon Network Western Europe Portugal",
-      "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec"
-    },
-    {
       "channel": "National Geographic (Croatia)",
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
@@ -129,10 +161,6 @@
     {
       "channel": "Cartoon Network CEE",
       "url": "http://193.33.39.108:9007/play/a00l"
-    },
-    {
-      "channel": "Cartoon Network CEE Romania (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America North Atlantic",
@@ -149,6 +177,10 @@
     {
       "channel": "National Geographic (Russia)",
       "url": "http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8"
+    },
+    {
+      "channel": "Cartoon Network CEE Romania (576i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
     }
   ]
 }
