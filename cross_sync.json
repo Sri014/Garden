@@ -1,26 +1,22 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 48,
+  "repaired": 43,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
       "url": "http://205.235.6.29:8000/play/a0xa/index.m3u8"
     },
     {
+      "channel": "Aastha Prime 1",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
+    },
+    {
       "channel": "TNT Sports Premium HD",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
     },
     {
-      "channel": "Aastha UK",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
-    },
-    {
-      "channel": "Aastha International",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
-    },
-    {
-      "channel": "Aastha Prime 1",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
+      "channel": "Anjan TV",
+      "url": "https://cdn.pishow.tv/ott/live/993/master.m3u8"
     },
     {
       "channel": "T Sports",
@@ -35,16 +31,12 @@
       "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
     },
     {
-      "channel": "Andy Haryana",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
-    },
-    {
       "channel": "Anand Wari TV",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
-      "channel": "Fox Sports 2",
-      "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
+      "channel": "Andy Haryana",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -63,12 +55,16 @@
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "B4U Music",
-      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
+      "channel": "Fox Sports 2",
+      "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
     },
     {
       "channel": "God Stands TV Hindi",
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
+    },
+    {
+      "channel": "B4U Music",
+      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
     },
     {
       "channel": "Kalika TV",
@@ -79,40 +75,40 @@
       "url": "http://103.148.210.190:8000/play/a0zu"
     },
     {
-      "channel": "Pratham News",
-      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "Pocket Films",
       "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"
+    },
+    {
+      "channel": "Samachar Plus 24x7",
+      "url": "https://fta.ektv.in/live/589/master.m3u8"
+    },
+    {
+      "channel": "Pratham News",
+      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "Cartoon Network (Italy)",
-      "url": "http://185.227.34.104/stream/122/index.m3u8"
+      "channel": "STV Haryana News",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
     },
     {
-      "channel": "ZB Cartoon",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+      "channel": "Unique TV",
+      "url": "https://fta.ektv.in/live/688/master.m3u8"
+    },
+    {
+      "channel": "Cartoon Network (Italy)",
+      "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
       "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
-      "channel": "Cartoon Network (United States) West (1080p)",
-      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
-    },
-    {
       "channel": "Cartoon Network CEE Germany",
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
-    },
-    {
-      "channel": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
     },
     {
       "channel": "Disney Channel Latin America Panregional HD",
@@ -125,10 +121,6 @@
     {
       "channel": "Investigation Discovery (France)",
       "url": "http://192.99.186.30/stream/81/index.m3u8"
-    },
-    {
-      "channel": "Investigation Discovery (United States) (1080p)",
-      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -147,10 +139,6 @@
       "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150"
     },
     {
-      "channel": "National Geographic (United States)",
-      "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
-    },
-    {
       "channel": "National Geographic (Croatia)",
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
@@ -167,6 +155,14 @@
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
+      "channel": "Cartoon Network CEE Romania (576i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
+    },
+    {
+      "channel": "FashionTV (India)",
+      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
+    },
+    {
       "channel": "National Geographic (Netherlands) HD",
       "url": "https://lb.iptvnetwork.net/ls28/10016/playlist.m3u8"
     },
@@ -175,24 +171,8 @@
       "url": "http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8"
     },
     {
-      "channel": "FashionTV (India)",
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
-    },
-    {
-      "channel": "Cartoon Network CEE Romania (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
-    },
-    {
       "channel": "Cartoon Network Western Europe Portugal",
       "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec"
-    },
-    {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
-    },
-    {
-      "channel": "National Geographic Wild (Romania) HD (1080i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
     }
   ]
 }
