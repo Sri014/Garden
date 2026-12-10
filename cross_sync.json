@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 41,
+  "repaired": 42,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
@@ -11,24 +11,20 @@
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
     },
     {
+      "channel": "Aastha UK",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
+    },
+    {
       "channel": "T Sports",
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
-      "channel": "B4U Movies",
-      "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
-    },
-    {
-      "channel": "B4U Kadak",
-      "url": "https://cdn.pishow.tv/ott/live/227/master.m3u8"
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
-    },
-    {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -51,6 +47,10 @@
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
+      "channel": "B4U Movies",
+      "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
+    },
+    {
       "channel": "God Stands TV Hindi",
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
@@ -67,8 +67,16 @@
       "url": "http://103.148.210.190:8000/play/a0zu"
     },
     {
+      "channel": "Gangaur TV",
+      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
+    },
+    {
       "channel": "Pratham News",
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "Santvani Channel",
+      "url": "https://cdn.pishow.tv/ott/live/475/master.m3u8"
     },
     {
       "channel": "Pocket Films",
@@ -79,16 +87,16 @@
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "STV Haryana News",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
-    },
-    {
       "channel": "Cartoon Network (Italy)",
       "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
     {
       "channel": "Cartoon Network (United States) HD East (1080p)",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+    },
+    {
+      "channel": "ZB Cartoon",
+      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -145,10 +153,6 @@
     {
       "channel": "Cartoon Network Latin America North Atlantic",
       "url": "http://45.173.12.70:8000/play/a0fj"
-    },
-    {
-      "channel": "Cartoon Network CEE Romania (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
     },
     {
       "channel": "FashionTV (India)",
