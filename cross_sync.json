@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 42,
+  "repaired": 45,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
@@ -15,20 +15,20 @@
       "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
     },
     {
-      "channel": "T Sports",
-      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
-    },
-    {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
-    },
-    {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
+    },
+    {
+      "channel": "T Sports",
+      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
+    },
+    {
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Fox Sports 2",
@@ -47,12 +47,12 @@
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "B4U Movies",
-      "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
-    },
-    {
       "channel": "God Stands TV Hindi",
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
+    },
+    {
+      "channel": "B4U Movies",
+      "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
     },
     {
       "channel": "B4U Music",
@@ -63,16 +63,20 @@
       "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
     },
     {
+      "channel": "Network 10",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/network10/playlist.m3u8"
+    },
+    {
       "channel": "Nickelodeon (India)",
       "url": "http://103.148.210.190:8000/play/a0zu"
     },
     {
-      "channel": "Gangaur TV",
-      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
-    },
-    {
       "channel": "Pratham News",
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "Anand TV (India)",
+      "url": "https://live.legitpro.co.in/anandtv/index.m3u8"
     },
     {
       "channel": "Santvani Channel",
@@ -91,12 +95,8 @@
       "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
     {
-      "channel": "Cartoon Network (United States) HD East (1080p)",
-      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
-    },
-    {
-      "channel": "ZB Cartoon",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8"
+      "channel": "Cartoon Network (United States) West (1080p)",
+      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
     },
     {
       "channel": "Cartoon Network Asia Thailand",
@@ -107,24 +107,28 @@
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
-      "channel": "Disney Channel Latin America Panregional HD",
-      "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+      "channel": "Investigation Discovery (France)",
+      "url": "http://192.99.186.30/stream/81/index.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America Brazil",
       "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
     },
     {
-      "channel": "Investigation Discovery (France)",
-      "url": "http://192.99.186.30/stream/81/index.m3u8"
-    },
-    {
       "channel": "Disney Jr. Latin America North HD",
       "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
     },
     {
+      "channel": "Disney Channel Latin America Panregional HD",
+      "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
+    },
+    {
       "channel": "Investigation Discovery (Sweden)",
       "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985"
+    },
+    {
+      "channel": "Investigation Discovery (United States) (1080p)",
+      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -137,6 +141,14 @@
     {
       "channel": "National Geographic (Denmark)",
       "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150"
+    },
+    {
+      "channel": "Investigation Discovery Latin America South",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8"
+    },
+    {
+      "channel": "National Geographic (United States)",
+      "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
     },
     {
       "channel": "National Geographic (Croatia)",
@@ -155,12 +167,12 @@
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
-      "channel": "FashionTV (India)",
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
-    },
-    {
       "channel": "National Geographic (Netherlands) HD",
       "url": "https://lb.iptvnetwork.net/ls28/10016/playlist.m3u8"
+    },
+    {
+      "channel": "FashionTV (India)",
+      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
     },
     {
       "channel": "National Geographic (Russia)",
