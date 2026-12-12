@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 40,
+  "repaired": 36,
   "channels": [
     {
       "channel": "TNT Sports (Chile)",
@@ -15,24 +15,16 @@
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
     },
     {
-      "channel": "Aastha UK",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
-    },
-    {
-      "channel": "Aastha International",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
-    },
-    {
       "channel": "T Sports",
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
-    },
-    {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
+    },
+    {
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -59,20 +51,20 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
-      "channel": "B4U Music",
-      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
-    },
-    {
       "channel": "B4U Movies",
       "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8"
     },
     {
-      "channel": "Kalika TV",
-      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
+      "channel": "B4U Music",
+      "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
     },
     {
-      "channel": "Hindi Khabar",
-      "url": "https://cdn.pishow.tv/ott/live/1041/master.m3u8"
+      "channel": "Bhakti Dhara",
+      "url": "https://newsliveindia.com:4433/bhaktidhara/index.m3u8"
+    },
+    {
+      "channel": "Kalika TV",
+      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8"
     },
     {
       "channel": "Nickelodeon (India)",
@@ -91,6 +83,10 @@
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
+      "channel": "STV Haryana News",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
+    },
+    {
       "channel": "Cartoon Network (Italy)",
       "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
@@ -103,16 +99,16 @@
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
+      "channel": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8"
+    },
+    {
       "channel": "Investigation Discovery (France)",
       "url": "http://192.99.186.30/stream/81/index.m3u8"
     },
     {
       "channel": "Disney Channel Latin America Panregional HD",
       "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
-    },
-    {
-      "channel": "Investigation Discovery (Sweden)",
-      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -123,20 +119,12 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
-      "channel": "National Geographic (Denmark)",
-      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150"
-    },
-    {
       "channel": "National Geographic (Croatia)",
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
     {
       "channel": "National Geographic Wild (Russia) HD",
       "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
-    },
-    {
-      "channel": "Cartoon Network CEE",
-      "url": "http://193.33.39.108:9007/play/a00l"
     },
     {
       "channel": "Cartoon Network Latin America North Atlantic",
@@ -153,10 +141,6 @@
     {
       "channel": "National Geographic (Russia)",
       "url": "http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8"
-    },
-    {
-      "channel": "Cartoon Network Asia Vietnam",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
     },
     {
       "channel": "Cartoon Network Western Europe Portugal",
