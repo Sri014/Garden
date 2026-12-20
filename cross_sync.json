@@ -15,12 +15,12 @@
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
-      "channel": "Andy Haryana",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
-    },
-    {
       "channel": "Anand Wari TV",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
+    },
+    {
+      "channel": "Andy Haryana",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -31,12 +31,12 @@
       "url": "https://techtraveleat.in/stream.m3u8?id=foodxp"
     },
     {
-      "channel": "Goldmines Bollywood",
-      "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "Goldmines 2",
       "url": "https://fta.ektv.in/live/46/46_0.m3u8"
+    },
+    {
+      "channel": "Goldmines Bollywood",
+      "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "God Stands TV Hindi",
@@ -55,10 +55,6 @@
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Janta TV",
-      "url": "https://fta.ektv.in/live/106/106_0.m3u8"
-    },
-    {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
@@ -71,24 +67,28 @@
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
     },
     {
-      "channel": "Cartoon Network Asia Thailand",
-      "url": "http://103.148.210.190:8000/play/a14r"
-    },
-    {
       "channel": "Cartoon Network Latin America Brazil",
       "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
+    },
+    {
+      "channel": "Cartoon Network Asia Thailand",
+      "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
       "channel": "Cartoon Network CEE Germany",
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
+      "channel": "Investigation Discovery (France)",
+      "url": "http://192.99.186.30/stream/81/index.m3u8"
+    },
+    {
       "channel": "Investigation Discovery (Brazil)",
       "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
     },
     {
-      "channel": "Investigation Discovery (France)",
-      "url": "http://192.99.186.30/stream/81/index.m3u8"
+      "channel": "FashionTV (India)",
+      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
     },
     {
       "channel": "Disney Channel Latin America South",
@@ -99,16 +99,16 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
     },
     {
-      "channel": "FashionTV (India)",
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
+      "channel": "National Geographic Wild (Russia) HD",
+      "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
     },
     {
       "channel": "National Geographic (Croatia)",
       "url": "http://176.61.157.250/NationalGeographic/index.m3u8"
     },
     {
-      "channel": "National Geographic Wild (Russia) HD",
-      "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
+      "channel": "B4U Bhojpuri + (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass"
     },
     {
       "channel": "Cartoon Network (Japan) HD",
@@ -119,7 +119,7 @@
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
-      "channel": "Disney Channel Latin America Panregional HD",
+      "channel": "Disney Channel Latin America PanregionalHD",
       "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
     },
     {
@@ -131,8 +131,8 @@
       "url": "http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8"
     },
     {
-      "channel": "B4U Bhojpuri",
-      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass"
+      "channel": "Cartoon Network Asia Vietnam",
+      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
     }
   ]
 }
