@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 36,
+  "repaired": 33,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -27,20 +27,16 @@
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
     },
     {
-      "channel": "Bharat AtoZ",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8"
-    },
-    {
       "channel": "Foodxp",
       "url": "https://techtraveleat.in/stream.m3u8?id=foodxp"
     },
     {
-      "channel": "Goldmines 2",
-      "url": "https://fta.ektv.in/live/46/46_0.m3u8"
-    },
-    {
       "channel": "Goldmines Bollywood",
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "Goldmines 2",
+      "url": "https://fta.ektv.in/live/46/46_0.m3u8"
     },
     {
       "channel": "God Stands TV Hindi",
@@ -59,6 +55,10 @@
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
+      "channel": "Janta TV",
+      "url": "https://fta.ektv.in/live/106/106_0.m3u8"
+    },
+    {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
@@ -67,32 +67,28 @@
       "url": "http://185.227.34.104/stream/122/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Asia Thailand",
-      "url": "http://103.148.210.190:8000/play/a14r"
-    },
-    {
       "channel": "Animal Planet (Brazil) HD",
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
     },
     {
-      "channel": "Cartoon Network CEE Germany",
-      "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
+      "channel": "Cartoon Network Asia Thailand",
+      "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
       "channel": "Cartoon Network Latin America Brazil",
       "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
     },
     {
-      "channel": "Investigation Discovery (France)",
-      "url": "http://192.99.186.30/stream/81/index.m3u8"
+      "channel": "Cartoon Network CEE Germany",
+      "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
       "channel": "Investigation Discovery (Brazil)",
       "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
     },
     {
-      "channel": "FashionTV (India)",
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
+      "channel": "Investigation Discovery (France)",
+      "url": "http://192.99.186.30/stream/81/index.m3u8"
     },
     {
       "channel": "Disney Channel Latin America South",
@@ -101,6 +97,10 @@
     {
       "channel": "Cartoon Network Latin America",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
+    },
+    {
+      "channel": "FashionTV (India)",
+      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass"
     },
     {
       "channel": "National Geographic (Croatia)",
@@ -123,24 +123,12 @@
       "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8"
     },
     {
-      "channel": "Disney Jr. Latin America",
-      "url": "http://190.14.10.19:16000/play/a02d/index.m3u8"
-    },
-    {
       "channel": "National Geographic (Netherlands) HD",
       "url": "https://lb.iptvnetwork.net/ls28/10016/playlist.m3u8"
     },
     {
       "channel": "National Geographic (Russia)",
       "url": "http://str2.iptvhd.ru:8080/National_Geo_HD/index.m3u8"
-    },
-    {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
-    },
-    {
-      "channel": "National Geographic Wild (Romania) HD (1080i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
     },
     {
       "channel": "B4U Bhojpuri",
