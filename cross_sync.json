@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 25,
+  "repaired": 27,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -15,12 +15,12 @@
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
-    },
-    {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
+    },
+    {
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -47,12 +47,16 @@
       "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
     },
     {
-      "channel": "Non Stop Bharat",
-      "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "9XM",
       "url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
+    },
+    {
+      "channel": "Gangaur TV",
+      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
+    },
+    {
+      "channel": "Non Stop Bharat",
+      "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "Pratham News",
@@ -85,6 +89,10 @@
     {
       "channel": "Cartoon Network Latin America South Pacific",
       "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8"
+    },
+    {
+      "channel": "Investigation Discovery",
+      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel": "Disney Channel Latin America South",
