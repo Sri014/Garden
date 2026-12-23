@@ -1,10 +1,22 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 24,
+  "repaired": 27,
   "channels": [
     {
       "channel": "Fox Sports HD",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
+    },
+    {
+      "channel": "Aastha International",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
+    },
+    {
+      "channel": "Aastha UK",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
+    },
+    {
+      "channel": "Aastha Prime 1",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
     },
     {
       "channel": "TNT Sports Premium HD",
@@ -21,6 +33,10 @@
     {
       "channel": "Anand Wari TV",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
+    },
+    {
+      "channel": "Colors Rishtey Americas",
+      "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -67,20 +83,12 @@
       "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
     },
     {
-      "channel": "Cartoon Network CEE Germany",
-      "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
-    },
-    {
       "channel": "Cartoon Network Asia Thailand",
       "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
-      "channel": "Disney Channel Latin America",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8"
-    },
-    {
-      "channel": "Disney Jr. Latin America South",
-      "url": "http://45.185.163.75:8000/play/a016/index.m3u8"
+      "channel": "Cartoon Network CEE Germany",
+      "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -97,6 +105,10 @@
     {
       "channel": "TNP News",
       "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8"
+    },
+    {
+      "channel": "National Geographic Latin America",
+      "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8"
     }
   ]
 }
