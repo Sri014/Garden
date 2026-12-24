@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 26,
+  "repaired": 23,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -21,10 +21,6 @@
     {
       "channel": "Anand Wari TV",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
-    },
-    {
-      "channel": "Colors Rishtey Americas",
-      "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
     },
     {
       "channel": "Bharat Samachar",
@@ -55,12 +51,12 @@
       "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Pratham News",
-      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "9XM",
       "url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
+    },
+    {
+      "channel": "Pratham News",
+      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "Times Now (720p)",
@@ -71,24 +67,20 @@
       "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Asia Thailand",
-      "url": "http://103.148.210.190:8000/play/a14r"
-    },
-    {
       "channel": "Cartoon Network CEE Germany",
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
-    },
-    {
-      "channel": "Cartoon Network Latin America",
-      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
+      "channel": "Cartoon Network Asia Thailand",
+      "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
       "channel": "Disney Channel Latin America South",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
+    },
+    {
+      "channel": "Cartoon Network Latin America",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America North Atlantic",
@@ -99,12 +91,8 @@
       "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8"
     },
     {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
-    },
-    {
-      "channel": "National Geographic Wild (Romania) HD (1080i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+      "channel": "Cartoon Network Asia Vietnam",
+      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
     }
   ]
 }
