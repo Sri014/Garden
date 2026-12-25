@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 26,
+  "repaired": 24,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -19,20 +19,16 @@
       "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
-    },
-    {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
-      "channel": "Bharat Samachar",
-      "url": "https://fta.ektv.in/live/97/97_0.m3u8"
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
-      "channel": "Fox Sports 2",
-      "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      "channel": "Bharat Samachar",
+      "url": "https://fta.ektv.in/live/97/97_0.m3u8"
     },
     {
       "channel": "Foodxp",
@@ -43,12 +39,12 @@
       "url": "https://fta.ektv.in/live/46/46_0.m3u8"
     },
     {
-      "channel": "Goldmines Bollywood",
-      "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "God Stands TV Hindi",
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
+    },
+    {
+      "channel": "Goldmines Bollywood",
+      "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "HNN 24x7",
@@ -79,10 +75,6 @@
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
-    },
-    {
       "channel": "Cartoon Network Latin America",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
     },
@@ -91,20 +83,20 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
-      "channel": "B4U Bhojpuri + (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass"
+      "channel": "Disney International HD",
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America North Atlantic",
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+      "channel": "Tunes 6",
+      "url": "https://stream.d6-pro.com/Tunes6music/live/video.m3u8"
     },
     {
-      "channel": "National Geographic Wild (Romania) HD (1080i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+      "channel": "Cartoon Network Asia Vietnam",
+      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
     }
   ]
 }
