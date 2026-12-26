@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 23,
+  "repaired": 29,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -11,20 +11,20 @@
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
     },
     {
-      "channel": "Anand Wari TV",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
+      "channel": "T Sports",
+      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
     },
     {
       "channel": "Andy Haryana",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
-      "channel": "Bharat Samachar",
-      "url": "https://fta.ektv.in/live/97/97_0.m3u8"
+      "channel": "Anand Wari TV",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"
     },
     {
-      "channel": "T Sports",
-      "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8"
+      "channel": "Bharat Samachar",
+      "url": "https://fta.ektv.in/live/97/97_0.m3u8"
     },
     {
       "channel": "Foodxp",
@@ -47,12 +47,16 @@
       "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
     },
     {
-      "channel": "Non Stop Bharat",
-      "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8"
+      "channel": "Gangaur TV",
+      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
     },
     {
       "channel": "9XM",
       "url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
+    },
+    {
+      "channel": "Non Stop Bharat",
+      "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8"
     },
     {
       "channel": "Pratham News",
@@ -71,12 +75,12 @@
       "url": "http://103.148.210.190:8000/play/a14r"
     },
     {
-      "channel": "ZB Music",
-      "url": "https://server.zillarbarta.com/zbmusic/index.m3u8"
-    },
-    {
       "channel": "Cartoon Network CEE Germany",
       "url": "http://94.130.48.67:8042/stream/109/index.m3u8"
+    },
+    {
+      "channel": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -87,12 +91,32 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
     },
     {
+      "channel": "Cartoon Network CEE Poland",
+      "url": "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8"
+    },
+    {
       "channel": "Cartoon Network Latin America North Atlantic",
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
+      "channel": "TNP News",
+      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8"
+    },
+    {
+      "channel": "Investigation Discovery Europe",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
+    },
+    {
       "channel": "Cartoon Network Asia Vietnam",
       "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
+    },
+    {
+      "channel": "National Geographic (Romania) (576i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+    },
+    {
+      "channel": "National Geographic Wild (Romania) HD (1080i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
     }
   ]
 }
