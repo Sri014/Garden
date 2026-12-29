@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 40,
+  "repaired": 39,
   "channels": [
     {
       "channel": "Fox Sports HD",
@@ -35,28 +35,12 @@
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Adhyatm TV",
-      "url": "https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8"
-    },
-    {
-      "channel": "God Stands TV Hindi",
-      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
-    },
-    {
       "channel": "HNN 24x7",
       "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
     },
     {
-      "channel": "CVR Health",
-      "url": "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8"
-    },
-    {
-      "channel": "DD Kisan",
-      "url": "https://cdn.pishow.tv/ott/live/223/master.m3u8"
-    },
-    {
-      "channel": "DD Madhya Pradesh",
-      "url": "https://cdn.pishow.tv/ott/live/31/master.m3u8"
+      "channel": "God Stands TV Hindi",
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
       "channel": "Non Stop Bharat",
@@ -67,20 +51,12 @@
       "url": "https://newsnation18.akamaized.net/newsnation18/master.m3u8"
     },
     {
-      "channel": "Prime News",
-      "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8"
-    },
-    {
       "channel": "Pratham News",
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Mastiii",
-      "url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8"
-    },
-    {
-      "channel": "Network 10",
-      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/network10/playlist.m3u8"
+      "channel": "Prime News",
+      "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8"
     },
     {
       "channel": "Times Now (720p)",
@@ -95,24 +71,48 @@
       "url": "http://200.50.155.180:8010/play/animal/index.m3u8"
     },
     {
-      "channel": "Cartoon Network (United States) West (1080p)",
-      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
+      "channel": "Asharq Discovery",
+      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
     },
     {
-      "channel": "Sana Plus",
-      "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8"
+      "channel": "Cartoon Network (United States) West (1080p)",
+      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
     },
     {
       "channel": "Investigation Discovery (United States) (1080p)",
       "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
-      "channel": "Cartoon Network Latin America",
-      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
+      "channel": "MTV Biggest Pop BR",
+      "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8"
     },
     {
-      "channel": "Disney Channel Latin America South",
-      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
+      "channel": "MTV Biggest Pop",
+      "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
+    },
+    {
+      "channel": "MTV Biggest Pop CA",
+      "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
+    },
+    {
+      "channel": "MTV Biggest Pop LatAm",
+      "url": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8"
+    },
+    {
+      "channel": "MTV Classic BR",
+      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
+    },
+    {
+      "channel": "MTV Classic CA",
+      "url": "https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8"
+    },
+    {
+      "channel": "MTV Classic LatAm",
+      "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
+    },
+    {
+      "channel": "MTV Flow Latino",
+      "url": "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8"
     },
     {
       "channel": "MTV Flow Latino LatAm",
@@ -127,16 +127,20 @@
       "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
     },
     {
+      "channel": "Cartoon Network Latin America",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
+    },
+    {
+      "channel": "Disney Channel Latin America South",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
+    },
+    {
       "channel": "National Geographic Latin America",
       "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8"
     },
     {
       "channel": "Nickelodeon Pluto TV",
       "url": "https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8"
-    },
-    {
-      "channel": "The Movie Club",
-      "url": "https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf"
     },
     {
       "channel": "Yo! MTV",
@@ -153,14 +157,6 @@
     {
       "channel": "Cartoon Network Asia Vietnam",
       "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
-    },
-    {
-      "channel": "National Geographic (Romania) (576i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
-    },
-    {
-      "channel": "National Geographic Wild (Romania) HD (1080i)",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
     }
   ]
 }
