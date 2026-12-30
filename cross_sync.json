@@ -1,14 +1,14 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 40,
+  "repaired": 45,
   "channels": [
     {
       "channel": "Fox Sports HD",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
     },
     {
-      "channel": "Aastha UK",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
+      "channel": "Cricket Gold",
+      "url": "https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8"
     },
     {
       "channel": "T Sports",
@@ -23,12 +23,12 @@
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"
     },
     {
-      "channel": "Colors Rishtey Americas",
-      "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
-    },
-    {
       "channel": "Bharat Samachar",
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
+    },
+    {
+      "channel": "Bharat AtoZ",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8"
     },
     {
       "channel": "Foodxp",
@@ -41,6 +41,10 @@
     {
       "channel": "Goldmines Bollywood",
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "HNN 24x7",
+      "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
     },
     {
       "channel": "Non Stop Bharat",
@@ -63,16 +67,20 @@
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "STV Haryana News",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
-    },
-    {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
       "channel": "SRK TV",
       "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
+    },
+    {
+      "channel": "Zee Business",
+      "url": "https://dwby15d04agvq.cloudfront.net/index_1.m3u8"
+    },
+    {
+      "channel": "Zee Delhi NCR Haryana",
+      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8"
     },
     {
       "channel": "Animal Planet Latin America HD",
@@ -83,16 +91,12 @@
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
     },
     {
+      "channel": "Cartoon Network Latin America South Atlantic",
+      "url": "http://158.172.217.18:8000/play/a03a/index.m3u8"
+    },
+    {
       "channel": "Asharq Discovery",
       "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
-    },
-    {
-      "channel": "Cartoon Network Asia Vietnam",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
-    },
-    {
-      "channel": "Cartoon Network Latin America Brazil",
-      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
     },
     {
       "channel": "MTV Biggest Pop",
@@ -103,28 +107,32 @@
       "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8"
     },
     {
-      "channel": "MTV Classic LatAm",
-      "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
+      "channel": "MTV Biggest Pop CA",
+      "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
     },
     {
       "channel": "MTV Biggest Pop LatAm",
       "url": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8"
     },
     {
-      "channel": "MTV Flow Latino",
-      "url": "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8"
+      "channel": "MTV Classic BR",
+      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
     },
     {
-      "channel": "MTV Biggest Pop CA",
-      "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
-    },
-    {
-      "channel": "MTV Flow Latino LatAm",
-      "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
+      "channel": "MTV Classic LatAm",
+      "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
     },
     {
       "channel": "MTV Classic CA",
       "url": "https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8"
+    },
+    {
+      "channel": "MTV Flow Latino",
+      "url": "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8"
+    },
+    {
+      "channel": "MTV Flow Latino LatAm",
+      "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
     },
     {
       "channel": "MTV Spankin' New",
@@ -133,10 +141,6 @@
     {
       "channel": "MTV Spankin' New CA",
       "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
-    },
-    {
-      "channel": "MTV Classic BR",
-      "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
@@ -161,6 +165,22 @@
     {
       "channel": "Cartoon Network Latin America North Atlantic",
       "url": "http://45.173.12.70:8000/play/a0fj"
+    },
+    {
+      "channel": "Disney Channel Latin America",
+      "url": "http://38.250.174.39:8199/play/a03h/index.m3u8"
+    },
+    {
+      "channel": "Investigation Discovery Latin America",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8"
+    },
+    {
+      "channel": "National Geographic (Romania) (576i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+    },
+    {
+      "channel": "National Geographic Wild (Romania) HD (1080i)",
+      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
     }
   ]
 }
