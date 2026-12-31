@@ -1,14 +1,10 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 51,
+  "repaired": 37,
   "channels": [
     {
       "channel": "Fox Sports HD",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
-    },
-    {
-      "channel": "Aastha Prime 1",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
     },
     {
       "channel": "T Sports",
@@ -27,10 +23,6 @@
       "url": "https://fta.ektv.in/live/97/97_0.m3u8"
     },
     {
-      "channel": "DD Himachal Pradesh",
-      "url": "https://fta.ektv.in/live/575/master.m3u8"
-    },
-    {
       "channel": "Foodxp",
       "url": "https://techtraveleat.in/stream.m3u8?id=foodxp"
     },
@@ -43,36 +35,8 @@
       "url": "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "India News Haryana",
-      "url": "https://fta.ektv.in/live/590/master.m3u8"
-    },
-    {
-      "channel": "India News",
-      "url": "https://fta.ektv.in/live/297/master.m3u8"
-    },
-    {
-      "channel": "India News Madhya Pradesh/Chhattisgarh",
-      "url": "https://fta.ektv.in/live/600/master.m3u8"
-    },
-    {
-      "channel": "India News Rajasthan",
-      "url": "https://fta.ektv.in/live/601/master.m3u8"
-    },
-    {
-      "channel": "India News Uttar Pradesh",
-      "url": "https://fta.ektv.in/live/304/master.m3u8"
-    },
-    {
-      "channel": "Janta TV",
-      "url": "https://fta.ektv.in/live/106/106_0.m3u8"
-    },
-    {
       "channel": "HNN 24x7",
       "url": "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
-    },
-    {
-      "channel": "Gangaur TV",
-      "url": "https://cdn.pishow.tv/ott/live/1221/master.m3u8"
     },
     {
       "channel": "Non Stop Bharat",
@@ -83,28 +47,24 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
-      "channel": "News Nation 81",
-      "url": "https://newsnation18.akamaized.net/newsnation18/master.m3u8"
+      "channel": "Prime News",
+      "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8"
     },
     {
       "channel": "Pratham News",
       "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
     },
     {
-      "channel": "Samachar Plus 24x7",
-      "url": "https://fta.ektv.in/live/589/master.m3u8"
-    },
-    {
-      "channel": "Prime News",
-      "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8"
-    },
-    {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
     },
     {
-      "channel": "Unique TV",
-      "url": "https://fta.ektv.in/live/688/master.m3u8"
+      "channel": "STV Haryana News",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
+    },
+    {
+      "channel": "SRK TV",
+      "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
     },
     {
       "channel": "Animal Planet Latin America HD",
@@ -115,24 +75,8 @@
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
     },
     {
-      "channel": "Asharq Discovery",
-      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
-    },
-    {
-      "channel": "Disney Jr. Latin America South",
-      "url": "http://45.185.163.75:8000/play/a016/index.m3u8"
-    },
-    {
-      "channel": "MTV Biggest Pop",
-      "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
-    },
-    {
-      "channel": "MTV Biggest Pop BR",
-      "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8"
-    },
-    {
-      "channel": "MTV Biggest Pop CA",
-      "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
+      "channel": "Cartoon Network Latin America Brazil",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
     },
     {
       "channel": "MTV Biggest Pop LatAm",
@@ -155,28 +99,24 @@
       "url": "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8"
     },
     {
-      "channel": "MTV Flow Latino LatAm",
-      "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
-    },
-    {
-      "channel": "MTV Spankin' New",
-      "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
-    },
-    {
-      "channel": "MTV Spankin' New CA",
-      "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
-    },
-    {
       "channel": "Disney Channel Latin America South",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8"
+    },
+    {
+      "channel": "MTV Flow Latino LatAm",
+      "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8"
     },
     {
-      "channel": "Investigation Discovery Latin America South",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8"
+      "channel": "MTV Spankin' New CA",
+      "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
+    },
+    {
+      "channel": "MTV Spankin' New",
+      "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
     },
     {
       "channel": "Nickelodeon Pluto TV",
@@ -195,8 +135,12 @@
       "url": "http://45.173.12.70:8000/play/a0fj"
     },
     {
-      "channel": "Investigation Discovery Latin America",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8"
+      "channel": "TV30 India",
+      "url": "https://stream.tv30bharat.com/hls/shree/bhattji.m3u8"
+    },
+    {
+      "channel": "Disney Jr. Latin America North HD",
+      "url": "http://181.78.14.26:4000/play/a073/index.m3u8"
     },
     {
       "channel": "National Geographic (Romania) (576i)",
