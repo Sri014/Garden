@@ -1,18 +1,30 @@
 {
   "source": "https://raw.githubusercontent.com/Sri014/3502/main/playlist_working.m3u",
-  "repaired": 39,
+  "repaired": 47,
   "channels": [
+    {
+      "channel": "Sky Sports Cricket",
+      "url": "http://15.204.22.117/stream/838/index.m3u8"
+    },
     {
       "channel": "Fox Sports HD",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
     },
     {
-      "channel": "Aastha Prime 1",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8"
+      "channel": "TNT Sports 1",
+      "url": "http://57.128.184.116:80/stream/729/index.m3u8"
     },
     {
-      "channel": "Aastha UK",
-      "url": "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
+      "channel": "TNT Sports 4",
+      "url": "http://57.128.184.116/stream/732/index.m3u8"
+    },
+    {
+      "channel": "TNT Sports 3",
+      "url": "http://57.128.184.116/stream/731/index.m3u8"
+    },
+    {
+      "channel": "TNT Sports 2",
+      "url": "http://57.128.184.116/stream/730/index.m3u8"
     },
     {
       "channel": "T Sports",
@@ -35,6 +47,10 @@
       "url": "https://techtraveleat.in/stream.m3u8?id=foodxp"
     },
     {
+      "channel": "Fox Sports 2",
+      "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+    },
+    {
       "channel": "Goldmines 2",
       "url": "https://fta.ektv.in/live/46/46_0.m3u8"
     },
@@ -55,16 +71,28 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8"
     },
     {
-      "channel": "Pratham News",
-      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
-    },
-    {
       "channel": "Prime News",
       "url": "https://cdn.pishow.tv/ott/live/1027/master.m3u8"
     },
     {
+      "channel": "Pratham News",
+      "url": "https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "channel": "Mahotsav TV",
+      "url": "https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8"
+    },
+    {
       "channel": "Times Now (720p)",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1mR1QUQ3Tg-VuKfiyjwNuA/master.m3u8"
+    },
+    {
+      "channel": "STV Haryana News",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8"
+    },
+    {
+      "channel": "SRK TV",
+      "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
     },
     {
       "channel": "Animal Planet Latin America HD",
@@ -75,20 +103,16 @@
       "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
     },
     {
+      "channel": "Cartoon Network Asia Vietnam",
+      "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
+    },
+    {
       "channel": "Cartoon Network (United States)",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
     },
     {
-      "channel": "Investigation Discovery (United States) (1080p)",
-      "url": "http://212.5.144.156:8080/id/index.m3u8"
-    },
-    {
       "channel": "MTV Biggest Pop",
       "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
-    },
-    {
-      "channel": "MTV Biggest Pop LatAm",
-      "url": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8"
     },
     {
       "channel": "MTV Biggest Pop BR",
@@ -99,8 +123,16 @@
       "url": "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
     },
     {
+      "channel": "MTV Biggest Pop LatAm",
+      "url": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8"
+    },
+    {
       "channel": "MTV Classic BR",
       "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
+    },
+    {
+      "channel": "Investigation Discovery (United States) (1080p)",
+      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel": "MTV Classic CA",
@@ -119,12 +151,12 @@
       "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
     },
     {
-      "channel": "MTV Spankin' New CA",
-      "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
-    },
-    {
       "channel": "MTV Spankin' New",
       "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
+    },
+    {
+      "channel": "MTV Spankin' New CA",
+      "url": "https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8"
     },
     {
       "channel": "Cartoon Network Latin America",
